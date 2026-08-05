@@ -1,0 +1,6 @@
+/.ai
+/.venv
+/CLAUDE.md
+/test_app.py
+/test_semf.py
+/__pycache__
